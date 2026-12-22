@@ -1,0 +1,15 @@
+PASS height of circle i equals our change in log productivity of row i, within 0.002: 238 of 238, largest gap 0.00016
+PASS radius squared is proportional to the 1993 hours share: largest relative gap 0.0094 (radius itself: 2.54); rank correlation 0.999988
+PASS weighted mean of the raw change, printed 0.898, within the last printed digit: 0.8972; within the last printed digit, not equal to it. Circle positions are whole graph units of 0.0015
+PASS its standard deviation, printed 2.795: 2.7951
+PASS its median, printed 0.024 (one graph unit is 0.0015): 0.0230
+PASS the percentile never falls when the raw change rises
+FAIL percentiles recomputed from the raw change equal those read, for at least 230 circles: 166 of 238 equal, largest difference 14, of the rest 40 sit at zero
+PASS percentile read equals the recomputed one for every circle alone at its position: 135 of 135; 72 of the 72 misses are among the 103 circles that share a position
+PASS percentile read lies in the range the positions allow, for all 238 circles: 238 of 238; the range is a single percentile for 144 and at most 15 percentiles wide
+PASS printed means of the raw change by country and by industry (Tables A2 and A3, panel B), within rounding plus one graph unit: 31 of 31, and 30 of 31 within rounding alone
+PASS the same, with circles at one position ordered by the percentile read and tied when it is the same, for all 238 circles: 238 of 238 equal
+PASS slope without controls, printed 0.36 (Table 1, A, column 1): 0.3591
+PASS slope with country trends, printed 0.57 (Table 1, A, column 2): 0.5720
+PASS one percentile holds more than half of the circles at zero, and no other group is of similar size: 42 circles at zero, largest group 27, next 4
+NOTE falls in robot density: 9 circles clearly below zero

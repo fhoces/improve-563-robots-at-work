@@ -1,0 +1,3 @@
+Main output, US, all industries: 3.5326, printed 3.5: MATCH
+Table A10: 36 of 36 cells equal at one decimal
+Growth a year behind the mean loss: 0.372 points as 100 x -ln(1 - loss) / 14 (accepted version: about 0.37), 0.362 as loss / 14 (journal abstract and final online appendix: about 0.36)

@@ -1,0 +1,7 @@
+file	address	bytes	sha256	licence	use
+robots_at_work.7z	https://dataverse.harvard.edu/api/access/datafile/3124321 (record https://doi.org/10.7910/DVN/5JWBXU, version 1.2)	163644740	ce501dd52eb4305c78b5e11639ca4d3e21458993e49e339c93d0fa49553f84bd	CC0 1.0	all inputs
+build/input/EUKLEMS/all_countries_09I.txt	inside robots_at_work.7z	17139656	ae113bb0ce89df657ad82ddc8404096134b332957b2ddb8324f8b9cd8fcfe60d	CC0 1.0	input
+build/input/PWT/pwt80.dta	inside robots_at_work.7z	2282960	4c6907693c335abe4a76d679b200125f2f00f2be8688d415beb2e88ff4a2dfe6	CC0 1.0	input
+figures_and_tables/micro_raw_prod_ch_rob_pctile.pdf	inside robots_at_work.7z	80331	30de11d45f4a1aad34a9f2594902154b082628a88d3c8e36189089f93cfb5ebd	CC0 1.0	input, read as printed
+figures_and_tables/micro_raw_prod_ch_rob.pdf	inside robots_at_work.7z	77552	06cb9e2d51f34db3a32e28931fc902705fe1c9200f90b1e8dc4fadbbaa79aab6	CC0 1.0	input, read as printed
+figures_and_tables/dstats_counterfactual_prod.tex	inside robots_at_work.7z	811	b9014018b5d49bdb6b40813b967d3bcfa0384862214460d15dd6a3f9a9041834	CC0 1.0	check only

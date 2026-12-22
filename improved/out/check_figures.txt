@@ -1,0 +1,8 @@
+PASS 238 circles in each figure (238, 238)
+PASS ticks fit to one graph unit 
+PASS radius sequence identical 
+PASS height sequence identical 
+PASS percentiles are whole numbers from 1 to 100 largest gap 0.0034
+PASS ends of figure B equal the printed -2.617 and 28.028 within 0.005 gaps -0.0008 0.0001
+one graph unit: A 0.00373 percentile points, B 0.001490 robots per million hours, height 0.000221 log points
+fitted line drawn in figure A, slope per 1.0 of percentile: [0.3591, 0.3591]
